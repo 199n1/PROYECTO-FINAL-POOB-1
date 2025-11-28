@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Uvas
+comment0.text=\r\n\ Clase\ que\ representa\ uvas\ en\ el\ juego\r\n\ Las\ uvas\ son\ frutas\ estaticas\ que\ otorgan\ 100\ puntos\r\n\ Aparecen\ en\ la\ Fase\ 2\ (despues\ de\ recolectar\ todos\ los\ bananos)\r\n
+comment1.params=x\ y
+comment1.target=Uvas(int,\ int)
+comment1.text=\r\n\ Constructor\ de\ Uvas\r\n\ @param\ x\ Posicion\ X\r\n\ @param\ y\ Posicion\ Y\r\n
+comment2.params=
+comment2.target=java.lang.String\ getTipo()
+comment2.text=\r\n\ Obtiene\ el\ tipo\ de\ fruta\r\n\ @return\ "Uvas"\r\n
+comment3.params=
+comment3.target=void\ actualizar()
+comment3.text=\r\n\ Actualiza\ el\ comportamiento\ de\ las\ uvas\r\n\ Las\ uvas\ son\ estaticas,\ no\ requieren\ actualizacion\r\n
+numComments=4

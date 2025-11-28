@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch MenuPrincipal",
+            "request": "launch",
+            "mainClass": "presentation.MenuPrincipal",
+            "projectName": "PROYECTO-FINAL-POOB-1"
+        }
+    ]
+}
