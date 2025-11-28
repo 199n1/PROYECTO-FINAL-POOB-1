@@ -47,14 +47,31 @@ public class CanvasJuego extends JPanel implements KeyListener {
      * Carga todas las imagenes del juego
      */
     private void cargarSprites() {
-        Toolkit toolkit = Toolkit.getDefaultToolkit();
-        sprites.put("helado_vainilla", toolkit.getImage("resources/sprites/helado_vainilla.png"));
-        sprites.put("helado_chocolate", toolkit.getImage("resources/sprites/helado_chocolate.png"));
-        sprites.put("troll", toolkit.getImage("resources/sprites/troll.png"));
-        sprites.put("uvas", toolkit.getImage("resources/sprites/uvas.png"));
-        sprites.put("banano", toolkit.getImage("resources/sprites/banano.png"));
-        sprites.put("bloque_hielo", toolkit.getImage("resources/sprites/bloque_hielo.png"));
-        sprites.put("iglu", toolkit.getImage("resources/sprites/iglu.png"));
+        sprites.put("helado_vainilla", cargarImagen("/resources/sprites/helado_vainilla.png"));
+        sprites.put("helado_chocolate", cargarImagen("/resources/sprites/helado_chocolate.png"));
+        sprites.put("troll", cargarImagen("/resources/sprites/troll.png"));
+        sprites.put("uvas", cargarImagen("/resources/sprites/uvas.png"));
+        sprites.put("banano", cargarImagen("/resources/sprites/banano.png"));
+        sprites.put("bloque_hielo", cargarImagen("/resources/sprites/bloque_hielo.png"));
+        sprites.put("iglu", cargarImagen("/resources/sprites/iglu.png"));
+    }
+    
+    /**
+     * Carga una imagen desde el classpath
+     */
+    private Image cargarImagen(String path) {
+        try {
+            java.net.URL imgURL = getClass().getResource(path);
+            if (imgURL != null) {
+                return new ImageIcon(imgURL).getImage();
+            } else {
+                System.err.println("No se encontro la imagen: " + path);
+                return null;
+            }
+        } catch (Exception e) {
+            System.err.println("Error al cargar imagen " + path + ": " + e.getMessage());
+            return null;
+        }
     }
     
     /**
