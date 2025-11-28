@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=MenuPrincipal
+comment0.text=\r\n\ Clase\ que\ representa\ el\ menu\ principal\ del\ juego\ Bad\ Ice\ Cream\r\n
+comment1.params=
+comment1.target=MenuPrincipal()
+comment1.text=\r\n\ Constructor\ del\ menu\ principal\r\n
+comment2.params=
+comment2.target=void\ configurarVentana()
+comment2.text=\r\n\ Configura\ las\ propiedades\ basicas\ de\ la\ ventana\r\n
+comment3.params=
+comment3.target=void\ inicializarComponentes()
+comment3.text=\r\n\ Inicializa\ y\ configura\ todos\ los\ componentes\ del\ menu\r\n
+comment4.params=e
+comment4.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment5.params=e
+comment5.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment6.params=etiqueta\ opciones
+comment6.target=javax.swing.JPanel\ crearPanelSeleccion(java.lang.String,\ java.lang.String[])
+comment6.text=\r\n\ Crea\ un\ panel\ con\ una\ etiqueta\ y\ un\ combo\ box\r\n
+comment7.params=
+comment7.target=void\ iniciarJuego()
+comment7.text=\r\n\ Inicia\ el\ juego\ con\ las\ opciones\ seleccionadas\r\n
+comment8.params=args
+comment8.target=void\ main(java.lang.String[])
+comment8.text=\r\n\ Metodo\ main\ para\ ejecutar\ el\ juego\r\n
+numComments=9

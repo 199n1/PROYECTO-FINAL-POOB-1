@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=GameException
+comment0.text=\r\n\ Excepcion\ personalizada\ para\ errores\ del\ juego\ Bad\ Ice\ Cream\r\n\ Maneja\ errores\ de\ mapa,\ movimiento\ e\ inicializacion\r\n
+comment1.params=mensaje
+comment1.target=GameException(java.lang.String)
+comment1.text=\r\n\ Constructor\ con\ mensaje\r\n
+comment2.params=mensaje\ tipoError
+comment2.target=GameException(java.lang.String,\ java.lang.String)
+comment2.text=\r\n\ Constructor\ con\ mensaje\ y\ tipo\ de\ error\r\n
+comment3.params=mensaje\ causa
+comment3.target=GameException(java.lang.String,\ java.lang.Throwable)
+comment3.text=\r\n\ Constructor\ con\ mensaje\ y\ causa\r\n
+comment4.params=
+comment4.target=java.lang.String\ getTipoError()
+comment4.text=\r\n\ Obtiene\ el\ tipo\ de\ error\r\n
+comment5.params=detalle
+comment5.target=GameException\ errorMapa(java.lang.String)
+comment5.text=\r\n\ Crea\ una\ excepcion\ de\ error\ de\ mapa\r\n
+comment6.params=detalle
+comment6.target=GameException\ errorMovimiento(java.lang.String)
+comment6.text=\r\n\ Crea\ una\ excepcion\ de\ error\ de\ movimiento\r\n
+comment7.params=detalle
+comment7.target=GameException\ errorInicializacion(java.lang.String)
+comment7.text=\r\n\ Crea\ una\ excepcion\ de\ error\ de\ inicializacion\r\n
+numComments=8
